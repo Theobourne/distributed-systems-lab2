@@ -1,0 +1,576 @@
+[
+  {
+    "timestamp": "2026-01-12T22:14:08.939405",
+    "clients": {
+      "K1": {
+        "node_id": "K1",
+        "node_type": "ClientNode",
+        "running": false,
+        "active_connections": 0,
+        "sent": 299,
+        "received": 280,
+        "lost": 0,
+        "pending": 19,
+        "avg_response_time": 0.8024489837033408,
+        "by_tag": {
+          "Z1": {
+            "sent": 150,
+            "received": 141,
+            "lost": 0
+          },
+          "Z2": {
+            "sent": 149,
+            "received": 139,
+            "lost": 0
+          }
+        }
+      },
+      "K2": {
+        "node_id": "K2",
+        "node_type": "ClientNode",
+        "running": false,
+        "active_connections": 0,
+        "sent": 299,
+        "received": 278,
+        "lost": 0,
+        "pending": 21,
+        "avg_response_time": 0.8012093803007826,
+        "by_tag": {
+          "Z2": {
+            "sent": 150,
+            "received": 141,
+            "lost": 0
+          },
+          "Z3": {
+            "sent": 149,
+            "received": 137,
+            "lost": 0
+          }
+        }
+      }
+    },
+    "queues": {
+      "Q1": {
+        "node_id": "Q1",
+        "node_type": "QueueNode",
+        "running": false,
+        "active_connections": 1,
+        "queue_type": "priority",
+        "queue_length": 1,
+        "reliable": true,
+        "pending_acks": 869,
+        "total_received": 870,
+        "total_dispatched": 869,
+        "by_tag": {
+          "Z1": {
+            "received": 218,
+            "dispatched": 218,
+            "avg_waiting_time": 5.348e-05
+          },
+          "Z2": {
+            "received": 435,
+            "dispatched": 435,
+            "avg_waiting_time": 8.689999999999998e-05
+          },
+          "Z3": {
+            "received": 217,
+            "dispatched": 216,
+            "avg_waiting_time": 7.808e-05
+          }
+        }
+      },
+      "Q21": {
+        "node_id": "Q21",
+        "node_type": "QueueNode",
+        "running": false,
+        "active_connections": 1,
+        "queue_type": "priority",
+        "queue_length": 0,
+        "reliable": false,
+        "pending_acks": 0,
+        "total_received": 298,
+        "total_dispatched": 298,
+        "by_tag": {
+          "Z3": {
+            "received": 81,
+            "dispatched": 81,
+            "avg_waiting_time": 0.00017580246913580247
+          },
+          "Z1": {
+            "received": 70,
+            "dispatched": 70,
+            "avg_waiting_time": 5.107142857142857e-05
+          },
+          "Z2": {
+            "received": 147,
+            "dispatched": 147,
+            "avg_waiting_time": 6.397e-05
+          }
+        }
+      },
+      "Q22": {
+        "node_id": "Q22",
+        "node_type": "QueueNode",
+        "running": false,
+        "active_connections": 1,
+        "queue_type": "priority",
+        "queue_length": 0,
+        "reliable": false,
+        "pending_acks": 0,
+        "total_received": 305,
+        "total_dispatched": 305,
+        "by_tag": {
+          "Z2": {
+            "received": 151,
+            "dispatched": 151,
+            "avg_waiting_time": 7.235e-05
+          },
+          "Z1": {
+            "received": 76,
+            "dispatched": 76,
+            "avg_waiting_time": 0.00026948684210526317
+          },
+          "Z3": {
+            "received": 78,
+            "dispatched": 78,
+            "avg_waiting_time": 4.620512820512821e-05
+          }
+        }
+      },
+      "Q23": {
+        "node_id": "Q23",
+        "node_type": "QueueNode",
+        "running": false,
+        "active_connections": 0,
+        "queue_type": "priority",
+        "queue_length": 1,
+        "reliable": false,
+        "pending_acks": 0,
+        "total_received": 311,
+        "total_dispatched": 310,
+        "by_tag": {
+          "Z2": {
+            "received": 163,
+            "dispatched": 162,
+            "avg_waiting_time": 6.271e-05
+          },
+          "Z1": {
+            "received": 81,
+            "dispatched": 81,
+            "avg_waiting_time": 3.064197530864198e-05
+          },
+          "Z3": {
+            "received": 67,
+            "dispatched": 67,
+            "avg_waiting_time": 8.3e-05
+          }
+        }
+      }
+    },
+    "processors": {
+      "P11": {
+        "node_id": "P11",
+        "node_type": "ProcessorNode",
+        "running": false,
+        "active_connections": 0,
+        "stage": 1,
+        "tags": [
+          "Z1"
+        ],
+        "total_processed": 109,
+        "total_failed": 0,
+        "avg_processing_time": 0.503035546305032,
+        "by_tag": {
+          "Z1": {
+            "processed": 109,
+            "failed": 0
+          }
+        }
+      },
+      "P12": {
+        "node_id": "P12",
+        "node_type": "ProcessorNode",
+        "running": false,
+        "active_connections": 1,
+        "stage": 1,
+        "tags": [
+          "Z2"
+        ],
+        "total_processed": 218,
+        "total_failed": 0,
+        "avg_processing_time": 0.48746518352592694,
+        "by_tag": {
+          "Z2": {
+            "processed": 218,
+            "failed": 0
+          }
+        }
+      },
+      "P13": {
+        "node_id": "P13",
+        "node_type": "ProcessorNode",
+        "running": false,
+        "active_connections": 1,
+        "stage": 1,
+        "tags": [
+          "Z1",
+          "Z2",
+          "Z3"
+        ],
+        "total_processed": 553,
+        "total_failed": 0,
+        "avg_processing_time": 0.500261715395826,
+        "by_tag": {
+          "Z3": {
+            "processed": 220,
+            "failed": 0
+          },
+          "Z2": {
+            "processed": 222,
+            "failed": 0
+          },
+          "Z1": {
+            "processed": 111,
+            "failed": 0
+          }
+        }
+      },
+      "P21": {
+        "node_id": "P21",
+        "node_type": "ProcessorNode",
+        "running": false,
+        "active_connections": 1,
+        "stage": 2,
+        "tags": [
+          "Z1",
+          "Z2",
+          "Z3"
+        ],
+        "total_processed": 292,
+        "total_failed": 19,
+        "avg_processing_time": 0.2999999999999984,
+        "by_tag": {
+          "Z3": {
+            "processed": 77,
+            "failed": 7
+          },
+          "Z1": {
+            "processed": 72,
+            "failed": 2
+          },
+          "Z2": {
+            "processed": 143,
+            "failed": 10
+          }
+        }
+      },
+      "P22": {
+        "node_id": "P22",
+        "node_type": "ProcessorNode",
+        "running": false,
+        "active_connections": 2,
+        "stage": 2,
+        "tags": [
+          "Z1",
+          "Z2",
+          "Z3"
+        ],
+        "total_processed": 304,
+        "total_failed": 14,
+        "avg_processing_time": 0.2999999999999983,
+        "by_tag": {
+          "Z2": {
+            "processed": 148,
+            "failed": 8
+          },
+          "Z1": {
+            "processed": 74,
+            "failed": 5
+          },
+          "Z3": {
+            "processed": 82,
+            "failed": 1
+          }
+        }
+      },
+      "P23": {
+        "node_id": "P23",
+        "node_type": "ProcessorNode",
+        "running": false,
+        "active_connections": 2,
+        "stage": 2,
+        "tags": [
+          "Z1",
+          "Z2",
+          "Z3"
+        ],
+        "total_processed": 303,
+        "total_failed": 21,
+        "avg_processing_time": 0.2999999999999983,
+        "by_tag": {
+          "Z2": {
+            "processed": 158,
+            "failed": 12
+          },
+          "Z1": {
+            "processed": 80,
+            "failed": 5
+          },
+          "Z3": {
+            "processed": 65,
+            "failed": 4
+          }
+        }
+      }
+    },
+    "distributor": {
+      "D": {
+        "node_id": "D",
+        "node_type": "DistributorNode",
+        "running": false,
+        "active_connections": 2,
+        "strategy": "round_robin",
+        "total_received": 881,
+        "total_forwarded": 881,
+        "by_queue": {
+          "Q21": {
+            "forwarded": 294
+          },
+          "Q22": {
+            "forwarded": 294
+          },
+          "Q23": {
+            "forwarded": 293
+          }
+        },
+        "by_tag": {
+          "Z3": {
+            "received": 219,
+            "forwarded": 219
+          },
+          "Z2": {
+            "received": 442,
+            "forwarded": 442
+          },
+          "Z1": {
+            "received": 220,
+            "forwarded": 220
+          }
+        }
+      }
+    },
+    "total_sent": 598,
+    "total_received": 558,
+    "success_rate": 93.31103678929766,
+    "total_processed": 1779,
+    "total_failed": 54,
+    "failure_rate": 3.0354131534569984,
+    "elapsed_time": 146.21496415138245,
+    "experiment_name": "queue_size_2000",
+    "config": {
+      "system": {
+        "monitoring_interval": 5,
+        "log_level": "INFO",
+        "simulation_duration": 60
+      },
+      "clients": {
+        "K1": {
+          "port": 6001,
+          "tags": [
+            "Z1",
+            "Z2"
+          ],
+          "generation_rate": 5,
+          "generation_duration": 60
+        },
+        "K2": {
+          "port": 6002,
+          "tags": [
+            "Z2",
+            "Z3"
+          ],
+          "generation_rate": 5,
+          "generation_duration": 60
+        }
+      },
+      "queues": {
+        "Q1": {
+          "port": 5001,
+          "type": "priority",
+          "reliable": true,
+          "max_size": 2000
+        },
+        "Q21": {
+          "port": 5021,
+          "type": "priority",
+          "reliable": false,
+          "max_size": 500
+        },
+        "Q22": {
+          "port": 5022,
+          "type": "priority",
+          "reliable": false,
+          "max_size": 500
+        },
+        "Q23": {
+          "port": 5023,
+          "type": "priority",
+          "reliable": false,
+          "max_size": 500
+        }
+      },
+      "processors": {
+        "P11": {
+          "port": 5011,
+          "stage": 1,
+          "tags": [
+            "Z1"
+          ],
+          "processing_time": {
+            "distribution": "exponential",
+            "lambda": 2.0
+          },
+          "initial_count": 1
+        },
+        "P12": {
+          "port": 5012,
+          "stage": 1,
+          "tags": [
+            "Z2"
+          ],
+          "processing_time": {
+            "distribution": "normal",
+            "mean": 0.5,
+            "std": 0.1
+          },
+          "initial_count": 1
+        },
+        "P13": {
+          "port": 5013,
+          "stage": 1,
+          "tags": [
+            "Z1",
+            "Z2",
+            "Z3"
+          ],
+          "processing_time": {
+            "distribution": "uniform",
+            "min": 0.2,
+            "max": 0.8
+          },
+          "initial_count": 1
+        },
+        "P21": {
+          "port": 5031,
+          "stage": 2,
+          "tags": [
+            "Z1",
+            "Z2",
+            "Z3"
+          ],
+          "failure_rate": 0.05,
+          "processing_time": {
+            "distribution": "fixed",
+            "value": 0.3
+          },
+          "initial_count": 1
+        },
+        "P22": {
+          "port": 5032,
+          "stage": 2,
+          "tags": [
+            "Z1",
+            "Z2",
+            "Z3"
+          ],
+          "failure_rate": 0.05,
+          "processing_time": {
+            "distribution": "fixed",
+            "value": 0.3
+          },
+          "initial_count": 1
+        },
+        "P23": {
+          "port": 5033,
+          "stage": 2,
+          "tags": [
+            "Z1",
+            "Z2",
+            "Z3"
+          ],
+          "failure_rate": 0.05,
+          "processing_time": {
+            "distribution": "fixed",
+            "value": 0.3
+          },
+          "initial_count": 1
+        }
+      },
+      "distributor": {
+        "port": 5100,
+        "strategy": "round_robin"
+      },
+      "dynamic_scaling": {
+        "enabled": true,
+        "thresholds": {
+          "Z1": 2.0,
+          "Z2": 1.5,
+          "Z3": 1.0
+        },
+        "monitoring_window": 50,
+        "cooldown": 10,
+        "max_processors_per_type": 5
+      },
+      "connections": {
+        "K1": [
+          "Q1"
+        ],
+        "K2": [
+          "Q1"
+        ],
+        "Q1": [
+          "P11",
+          "P12",
+          "P13"
+        ],
+        "P11": [
+          "D"
+        ],
+        "P12": [
+          "D"
+        ],
+        "P13": [
+          "D"
+        ],
+        "D": [
+          "Q21",
+          "Q22",
+          "Q23"
+        ],
+        "Q21": [
+          "P21"
+        ],
+        "Q22": [
+          "P22"
+        ],
+        "Q23": [
+          "P23"
+        ],
+        "P21": [
+          "K1",
+          "K2"
+        ],
+        "P22": [
+          "K1",
+          "K2"
+        ],
+        "P23": [
+          "K1",
+          "K2"
+        ]
+      }
+    },
+    "parameter": "queue_size",
+    "value": 2000
+  }
+]
